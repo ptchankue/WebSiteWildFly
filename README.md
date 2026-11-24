@@ -7,6 +7,7 @@
 
 `http://localhost:8080/WebSite/`
 
+![Screenshot of the home page](screens/home-page.png)
 
 `./add-user.sh -u admin -p 'YourStrongPassword1!'`
 
